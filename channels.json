@@ -277,7 +277,7 @@
       "recommendedBuffering": {
         "minBufferMs": 120000,
         "maxBufferMs": 120000,
-        "bufferForPlaybackMs": 7000,
+        "bufferForPlaybackMs": 5000,
         "bufferForPlaybackAfterRebufferMs": 50000
       }
     },
