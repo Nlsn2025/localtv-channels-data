@@ -95,7 +95,7 @@
       "url2": "https://live2.eu-north-1a.cf.dmcdn.net/sec2(hTsCRuXyP32UVex3RnqCEHULlYnMsQ4RCh-EQRzc4w7rfdjDOfTJDXSrVa3lE6fCsYAUKjspkx7DjEYFZfA8NucyM95OjMCJYT6_Zrm4CqhB8A4cVY4RStMIXJsv94F_)/cloud/3/xarufnm/d/live-380.m3u8",
       "icon2": "https://www.reduno.com.bo/img/estructura/logo_red_uno_2023.png",
       "icon": "https://hd.reduno.com.bo/assets/images/captura-de-pantalla-2025-05-21.png",
-      "useCustomResolver": true,      
+      "useCustomResolver": true,
       "customResolveUrlPath": "$.qualities.auto[0].url",
       "is_live": true
     },
@@ -277,18 +277,36 @@
       "recommendedBuffering": {
         "minBufferMs": 120000,
         "maxBufferMs": 120000,
-        "bufferForPlaybackMs": 7000,
+        "bufferForPlaybackMs": 5000,
         "bufferForPlaybackAfterRebufferMs": 50000
       }
     },
     {
       "id": "boliviatv72",
       "name": "BoliviaTv 7.2",
-      "url":"https://geo.dailymotion.com/videos/x9ny70y",
+      "url2": "https://live2.eu-north-1b.cf.dmcdn.net/sec2(0gjiVC-ZCJH5bDCNneL5SSxo221y6OrZnVjQuAWCafbaNYFsCHSzfVkXdnC-KF9Gp0CVU9aIC6eGTraog8aDjisV-7A_wpd3H7jb6COun4ctnOkurMDWemRym06xVfHDwtL8mhR5BM-0LFCc8zcUjf7WUXCH-kQ-w2yf-QOOpRdm0ai7RcFh7Cgcki_4f9IO)/cloud/3/x9ny70y/d/live-aac-128.m3u8",
+      "url": "https://cdndirector.dailymotion.com/cdn/live/video/x9ny70y.m3u8?sec=VQNAGylMd5I5iT4x4X7eo7gIDZm-HSiMm5PyZzy-X4URxrXVPeAp0cla-qK1wqxGbaW6Dh017pxhAx1tiTYrvIwwpWlFuYrGA0_CfxglfhLc_W50GtRmlM4olNs0XbZJ",
+      "url3": "https://geo.dailymotion.com/videos/x9ny70y",
       "icon": "https://www.boliviatv.bo/principal/images/icons/logos/logo_defecto.jpg",
       "is_live": true,
-      "useCustomResolver": true,
-      "customResolveUrlPath": "$.stream.url",
+      "requiresSession": true,
+      "session": {
+        "url": "https://geo.dailymotion.com/videos/x9ny70y",
+        "method": "GET",
+        "body": {
+          "channel": "bolivia_tv"
+        },
+        "additionalHeaders": {
+          "Referer": "https://geo.dailymotion.com",
+          "Origin": "https://geo.dailymotion.com",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        },
+        "response": {
+          "streamUrl": "$.stream.url",
+          "refreshAfterSeconds": "3600",
+          "expiresAtUnix": "3600"
+        }
+      },
       "additionalHeaders": {
         "Referer": "https://geo.dailymotion.com",
         "Origin": "https://geo.dailymotion.com",
@@ -298,12 +316,29 @@
     {
       "id": "boliviatv71",
       "name": "BoliviaTv 7.1",
-      "url": "https://geo.dailymotion.com/videos/x9nzqpo",
+      "url2": "https://live2.eu-north-1a.cf.dmcdn.net/sec2(eY5Ke8FsW6XHn8iRvS9N0v9eLgIFt8VbMuhJUDpNW9iBmn_yYrpdd_O0B7dg-18FgAp2BmgcvhpHtQ2H56YBwY40eAwU7Go245l4LOggwaWwZd71NhhfUxH-ZTHkJg93YIzCprumlfvDZMgKc88C_v7lDy0qacy_UkhjSknUbhs6sPMIdpP2p1JiRsn5qzwP)/cloud/3/x9nzqpo/d/live-aac-128.m3u8",
+      "url": "https://cdndirector.dailymotion.com/cdn/live/video/x9nzqpo.m3u8?sec=d0O0IyTS0YGcRoGp09daB44_l2DUKdtmcV1QLLHDoyUQAwNyfbiOtiHGizs0OlUwCdGUWVqkDQL_q2hFuqW8uS7J1iNlg1LxGSQUIA1W-UVAj15dloVgfpAfManlfzRQ",
       "icon": "https://www.boliviatv.bo/principal/images/icons/logos/logo_defecto.jpg",
       "is_live": true,
-      "useCustomResolver": true,
-      "customResolveUrlPath": "$.stream.url",
-     "additionalHeaders": {
+      "requiresSession": true,
+      "session": {
+        "url": "https://geo.dailymotion.com/videos/x9nzqpo",
+        "method": "GET",
+        "body": {
+          "channel": "bolivia_tv"
+        },
+        "additionalHeaders": {
+          "Referer": "https://geo.dailymotion.com",
+          "Origin": "https://geo.dailymotion.com",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        },
+        "response": {
+          "streamUrl": "$.stream.url",
+          "refreshAfterSeconds": "3600",
+          "expiresAtUnix": "3600"
+        }
+      },
+      "additionalHeaders": {
         "Referer": "https://geo.dailymotion.com",
         "Origin": "https://geo.dailymotion.com",
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
@@ -336,14 +371,14 @@
     {
       "id": "radiofidestv",
       "name": "Radio Fides tv",
-      "url": "https://use22.playlist.ttvnw.net/v1/playlist/CtgHEsaeb1aOaM0NzE_9biyucJoMprWYJLFSV87KYZbYsz2A5yP4v4xMS6UqKFkK1PGOjKue2AC2zPWWqtZQPdc9_4qYcPMUXt_yobQ81h9tBQsoa9PKAm4nt5GS9mhzPR6PWLdTqP1LIdQc3drqDp73zHtjp6gGGwzY9zOZqcys8hLJXp4RyCOJEpFwMgYLufHnNbO5pIDQJtbWCEM63jsXomCrsqUZFBbk21zkYovt7PZKSVQB59UrvGyvkTTdLwpNhB0j8mXAswrdOhvbsFvt5A4oycvDFtaqztX6UXUEEsu76TZCUXB8Q9CAtz1HlDNvpENCdQCPDga6abMn-6BIpZQsVMxfAqZnlaV1k4_d9-6KelRJlYi8NuOVQvFmnyE3LOrQds5JJU56GuBSkeVem-cKbSzxk29CfYiyzh2ZvGp-mrH24DpJKWSNP18xbvu-VIKLp-3E4NWxh7qjsqB9lum4UxB8rC-8l8c9YvCrOsTVWKC3ppKIfq92rDcVkriAYBIHk2mk7_wdETMbV1bF8W57sgwNqhqH_NuJIWNvt8aG2Pr8kutHfXTK3X1YDo-yeTJHiLNu9RUBWe0EU97_jfDz8IJPy3fkqsDEfyI-GeORnNZe_-GAPsD8C1myOMilawzylSMfwVvunZ2gJT8YzPXbGvwmEkR2ewI93Jh0_I3VxmtTGD-Msp2smC0t0c2NE7PVtSwz4zS49z0D5GUBNj4tvfJ0Sl5B381bLHMtGVWXXEiLEfmIG1KyFDmHFcGUUpaBFFd-LdKULlsxwtrc6QjfB6GR_17MQEMQM_4IvcxIfarnpyl-eBuU6OGvnrPa125MqRPgMmwTapPUvcnilEXQMZcDKqXn8VFensklhS_ykSAo8Gjdx2VFBl4Bj6rNURA2b7S9DEaxYqZbPOCN0dKfw9Gna1VZtMIjEJEs-KA7b8FWW0p7-7Xo74XWYUl6g2W5Hs326TlFE737PNUOv__c_0DQcmJ9F23VhY-N1aOYfbyL4m5XklgMlFoB57LkSyt0W93ZJKBp_2MHjY-SoS4hoLTnti_6IUq93rLTquT6k8NduQ5cOKUR3qzI_jQs9Ytw8E2XnPikNebRe1wpKsstI_JHbhdSm-XYS3eD5_Wxvw6zg2a52-IxX9u4b86HK55uoiTNjJ5Ytw2jla3uXuPwPpyUPT91GDXsxO41oaLK0KHr6D_Yf_tQxwLRPdyZIxTEpBrY4haDkqJWH4QTVn73pnqYEeCpdaJYqHn4Lv76IC06ZJetdxcRp7wgMl_xlPxMqMrl8VK0MlLnhAqz5bABcb_1AWrFGgyaLl6qsPxQrwgzhysgASoJdXMtZWFzdC0yMNIQ.m3u8",
+      "url": "https://usher.ttvnw.net/api/v2/channel/hls/radiofidesbolivia.m3u8?acmb=eyJBcHBWZXJzaW9uIjoiNWY3NWI4ODMtOWM1YS00MjFhLTk1ZWQtODgxMDMzODA0ZWI1IiwiQ2xpZW50QXBwIjoidHdpbGlnaHQiLCJVUkwiOiJodHRwczovL3d3dy50d2l0Y2gudHYvcmFkaW9maWRlc2JvbGl2aWEifQ%3D%3D&allow_source=true&browser_family=chrome&browser_version=149.0&cdm=wv&enable_score=true&fast_bread=true&include_unavailable=true&lang=en&os_name=Linux&os_version=undefined&p=9622013&platform=web&play_session_id=2cb7ff7a927b405ab02ca3e760cb0ca1&player_backend=mediaplayer&player_version=1.59.0-rc.2&playlist_include_framerate=true&reassignments_supported=true&sig=8fb8c6e600c129f9976e29a87e90a168b817fb32&supported_codecs=av1,h264&token=%7B%22adblock%22%3Afalse%2C%22authorization%22%3A%7B%22forbidden%22%3Afalse%2C%22reason%22%3A%22%22%7D%2C%22blackout_enabled%22%3Afalse%2C%22channel%22%3A%22radiofidesbolivia%22%2C%22channel_id%22%3A1110475038%2C%22chansub%22%3A%7B%22restricted_bitrates%22%3A%5B%5D%2C%22view_until%22%3A1924905600%7D%2C%22ci_gb%22%3Afalse%2C%22geoblock_reason%22%3A%22%22%2C%22device_id%22%3A%22f8388b2683d349f19b7ce65c4062046a%22%2C%22expires%22%3A1796376195%2C%22extended_history_allowed%22%3Afalse%2C%22game%22%3A%22%22%2C%22hide_ads%22%3Afalse%2C%22https_required%22%3Atrue%2C%22mature%22%3Afalse%2C%22notification_id%22%3Anull%2C%22partner%22%3Afalse%2C%22platform%22%3A%22web%22%2C%22player_type%22%3A%22site%22%2C%22private%22%3A%7B%22allowed_to_view%22%3Atrue%7D%2C%22privileged%22%3Afalse%2C%22role%22%3A%22%22%2C%22server_ads%22%3Atrue%2C%22show_ads%22%3Atrue%2C%22subscriber%22%3Afalse%2C%22turbo%22%3Afalse%2C%22user_id%22%3Anull%2C%22user_ip%22%3A%2252.234.41.74%22%2C%22version%22%3A3%2C%22maximum_resolution%22%3A%22FULL_HD%22%2C%22maximum_video_bitrate_kbps%22%3A12500%2C%22maximum_resolution_reasons%22%3A%7B%22QUAD_HD%22%3A%5B%22AUTHZ_NOT_LOGGED_IN%22%5D%2C%22ULTRA_HD%22%3A%5B%22AUTHZ_NOT_LOGGED_IN%22%5D%7D%2C%22maximum_video_bitrate_kbps_reasons%22%3A%5B%22AUTHZ_DISALLOWED_BITRATE%22%5D%7D&transcode_mode=cbr_v1",
       "icon": "https://cdn.radoxo.com/images/bolivia/radio-fides-oruro.webp?v=1788346802",
       "is_live": true
     },
     {
       "id": "contactobolivia",
       "name": "Contacto Bolivia",
-      "url": "https://live-sa.streann.tech/contactobolivia1/contactobolivia1/chunks.m3u8?auth=eyJhbGciOiJIUzI1NiJ9.eyJ1aWQiOiJhbm9ueW1vdXMiLCJleHAiOjE3OTU3MTY5NzIsInJpZCI6IjViOGVkNzcwMmNkYzAzNTJiOGUyMWFjYiIsImtleSI6ImtleTEiLCJjaWQiOiI1YjhmMDE4ZTJjZGMwMzUyYjhlMjFhZWUifQ.vy4s4VGMs7xGmMB2s0heeQ7FZ29qcQIejEyEgsqKVOg",
+      "url": "https://live-sa.streann.tech/contactobolivia1/contactobolivia1/chunks.m3u8?auth=eyJhbGciOiJIUzI1NiJ9.eyJ1aWQiOiJhbm9ueW1vdXMiLCJleHAiOjE3OTYzODU3NzgsInJpZCI6IjViOGVkNzcwMmNkYzAzNTJiOGUyMWFjYiIsImtleSI6ImtleTEiLCJjaWQiOiI1YjhmMDE4ZTJjZGMwMzUyYjhlMjFhZWUifQ.IBImbz2NseOikkLglHBIs78cIpRobTMruZSLlw7X65c",
       "icon": "https://www.contactobolivia.com.bo/images/imagenes/logo-images/BOLIVIA%20COLORES.png",
       "is_live": true
     },
@@ -501,12 +536,14 @@
     {
       "id": "seotvmovies",
       "name": "SeoTv movies",
-      "url": "https://seo.tv.bo/live.php?ch=pelis_hd",
+      "url2": "https://seo.tv.bo/live.php?ch=pelis_hd",
+      "url": "https://seo.tv.bo/seotvpeliculassd/main_stream.m3u8?session=a0197eb7-dcfa-41a4-a331-5613092d5339",
       "icon": "https://i.ytimg.com/vi/TdXBUCNMzWk/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGHIgPihCMA8=&rs=AOn4CLAloq4x5uC0UYigAk_2a_vEagLsLQ",
       "is_live": true,
       "enabled": false,
       "additionalHeaders": {
-        "Referer": "https://seo.tv.bo"
+        "Referer": "https://seo.tv.bo",
+        "X-Seo-Token": "mundial2026_seo"
       },
       "recommendedBuffering": {
         "minBufferMs": 60000,
@@ -518,12 +555,14 @@
     {
       "id": "seotv.1",
       "name": "SeoTv.1",
-      "url": "https://seo.tv.bo/live.php?ch=seotv_SD",
+      "url2": "https://seo.tv.bo/live.php?ch=seotv_SD",
+      "url": "https://seo.tv.bo/seotvSD/main_stream.m3u8?session=556011fc-c81a-4e67-9c83-6991a4d6a2e5",
       "icon": "https://i.ytimg.com/vi/TdXBUCNMzWk/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGHIgPihCMA8=&rs=AOn4CLAloq4x5uC0UYigAk_2a_vEagLsLQ",
       "is_live": true,
       "enabled": false,
       "additionalHeaders": {
-        "Referer": "https://seo.tv.bo"
+        "Referer": "https://seo.tv.bo",
+        "X-Seo-Token": "mundial2026_seo"
       },
       "recommendedBuffering": {
         "minBufferMs": 60000,
@@ -535,12 +574,15 @@
     {
       "id": "seotv.novelas",
       "name": "SeoTv.Novelas",
-      "url": "https://seo.tv.bo/live.php?ch=novelas_sd",
+      "url2": "https://seo.tv.bo/live.php?ch=novelas_sd",
+      "url3":"https://seo.tv.bo/seotvnovelas/main_stream.m3u8?session=cab85b33-741a-4dd1-91b6-599464e3c59c",
+      "url": "https://seo.tv.bo/seotvnovelas/index.m3u8?cookieCheck=1",
       "icon": "https://i.ytimg.com/vi/TdXBUCNMzWk/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGHIgPihCMA8=&rs=AOn4CLAloq4x5uC0UYigAk_2a_vEagLsLQ",
       "is_live": true,
       "enabled": false,
       "additionalHeaders": {
-        "Referer": "https://seo.tv.bo"
+        "Referer": "https://seo.tv.bo",
+        "X-Seo-Token": "mundial2026_seo"
       },
       "recommendedBuffering": {
         "minBufferMs": 60000,
@@ -552,12 +594,14 @@
     {
       "id": "seotv.kids",
       "name": "SeoTv.Kids",
-      "url": "https://seo.tv.bo/live.php?ch=kids_sd",
+      "url2": "https://seo.tv.bo/live.php?ch=kids_sd",
+      "url": "https://seo.tv.bo/seotvkids/main_stream.m3u8?session=80421f00-a53b-42bf-93de-31fc012f157b",
       "icon": "https://i.ytimg.com/vi/TdXBUCNMzWk/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGHIgPihCMA8=&rs=AOn4CLAloq4x5uC0UYigAk_2a_vEagLsLQ",
       "is_live": true,
       "enabled": false,
       "additionalHeaders": {
-        "Referer": "https://seo.tv.bo"
+        "Referer": "https://seo.tv.bo",
+        "X-Seo-Token": "mundial2026_seo"
       },
       "recommendedBuffering": {
         "minBufferMs": 60000,
@@ -569,12 +613,14 @@
     {
       "id": "seotv.musica",
       "name": "SeoTv.Musica",
-      "url": "https://seo.tv.bo/live.php?ch=musica_SD",
+      "url2": "https://seo.tv.bo/live.php?ch=musica_SD",
+      "url": "https://seo.tv.bo/seotvmusica/main_stream.m3u8?session=d68f0b7f-1cb0-40d6-a268-71d98f7834e0",
       "icon": "https://i.ytimg.com/vi/TdXBUCNMzWk/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGHIgPihCMA8=&rs=AOn4CLAloq4x5uC0UYigAk_2a_vEagLsLQ",
       "is_live": false,
       "enabled": false,
       "additionalHeaders": {
-        "Referer": "https://seo.tv.bo"
+        "Referer": "https://seo.tv.bo",
+        "X-Seo-Token": "mundial2026_seo"
       },
       "recommendedBuffering": {
         "minBufferMs": 60000,
@@ -586,12 +632,14 @@
     {
       "id": "seotv.abyayala",
       "name": "SeoTv.Abya.Yala.tv",
-      "url": "https://seo.tv.bo/live.php?ch=abyayala_sd",
+      "url2": "https://seo.tv.bo/live.php?ch=abyayala_sd",
+      "url": "https://seo.tv.bo/hls/AbyaYala.m3u8",
       "icon": "https://i.ytimg.com/vi/TdXBUCNMzWk/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGHIgPihCMA8=&rs=AOn4CLAloq4x5uC0UYigAk_2a_vEagLsLQ",
       "is_live": true,
       "enabled": false,
       "additionalHeaders": {
-        "Referer": "https://seo.tv.bo"
+        "Referer": "https://seo.tv.bo",
+        "X-Seo-Token": "mundial2026_seo"
       }
     },
     {
