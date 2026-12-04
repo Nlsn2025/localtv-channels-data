@@ -540,6 +540,7 @@
       "url": "https://seo.tv.bo/seotvpeliculassd/main_stream.m3u8?session=a0197eb7-dcfa-41a4-a331-5613092d5339",
       "icon": "https://i.ytimg.com/vi/TdXBUCNMzWk/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGHIgPihCMA8=&rs=AOn4CLAloq4x5uC0UYigAk_2a_vEagLsLQ",
       "is_live": true,
+      "enabled": false,
       "additionalHeaders": {
         "Referer": "https://seo.tv.bo",
         "X-Seo-Token": "mundial2026_seo"
@@ -558,6 +559,7 @@
       "url": "https://seo.tv.bo/seotvSD/main_stream.m3u8?session=556011fc-c81a-4e67-9c83-6991a4d6a2e5",
       "icon": "https://i.ytimg.com/vi/TdXBUCNMzWk/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGHIgPihCMA8=&rs=AOn4CLAloq4x5uC0UYigAk_2a_vEagLsLQ",
       "is_live": true,
+      "enabled": false,
       "additionalHeaders": {
         "Referer": "https://seo.tv.bo",
         "X-Seo-Token": "mundial2026_seo"
@@ -573,9 +575,11 @@
       "id": "seotv.novelas",
       "name": "SeoTv.Novelas",
       "url2": "https://seo.tv.bo/live.php?ch=novelas_sd",
-      "url":"https://seo.tv.bo/seotvnovelas/main_stream.m3u8?session=cab85b33-741a-4dd1-91b6-599464e3c59c",
+      "url3":"https://seo.tv.bo/seotvnovelas/main_stream.m3u8?session=cab85b33-741a-4dd1-91b6-599464e3c59c",
+      "url": "https://seo.tv.bo/seotvnovelas/index.m3u8?cookieCheck=1",
       "icon": "https://i.ytimg.com/vi/TdXBUCNMzWk/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGHIgPihCMA8=&rs=AOn4CLAloq4x5uC0UYigAk_2a_vEagLsLQ",
       "is_live": true,
+      "enabled": false,
       "additionalHeaders": {
         "Referer": "https://seo.tv.bo",
         "X-Seo-Token": "mundial2026_seo"
@@ -594,6 +598,7 @@
       "url": "https://seo.tv.bo/seotvkids/main_stream.m3u8?session=80421f00-a53b-42bf-93de-31fc012f157b",
       "icon": "https://i.ytimg.com/vi/TdXBUCNMzWk/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGHIgPihCMA8=&rs=AOn4CLAloq4x5uC0UYigAk_2a_vEagLsLQ",
       "is_live": true,
+      "enabled": false,
       "additionalHeaders": {
         "Referer": "https://seo.tv.bo",
         "X-Seo-Token": "mundial2026_seo"
@@ -612,6 +617,7 @@
       "url": "https://seo.tv.bo/seotvmusica/main_stream.m3u8?session=d68f0b7f-1cb0-40d6-a268-71d98f7834e0",
       "icon": "https://i.ytimg.com/vi/TdXBUCNMzWk/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGHIgPihCMA8=&rs=AOn4CLAloq4x5uC0UYigAk_2a_vEagLsLQ",
       "is_live": false,
+      "enabled": false,
       "additionalHeaders": {
         "Referer": "https://seo.tv.bo",
         "X-Seo-Token": "mundial2026_seo"
@@ -630,6 +636,7 @@
       "url": "https://seo.tv.bo/hls/AbyaYala.m3u8",
       "icon": "https://i.ytimg.com/vi/TdXBUCNMzWk/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGHIgPihCMA8=&rs=AOn4CLAloq4x5uC0UYigAk_2a_vEagLsLQ",
       "is_live": true,
+      "enabled": false,
       "additionalHeaders": {
         "Referer": "https://seo.tv.bo",
         "X-Seo-Token": "mundial2026_seo"
