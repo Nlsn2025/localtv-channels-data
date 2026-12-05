@@ -65,6 +65,12 @@
     ],
     "visible": true
   },
+  "banner": {
+    "title":"Bolivians movies only",       
+    "description":"This secion is for Bolivian's movies only. Each week we are going to update our movies.", 
+    "icon": "http://example.jpg", 
+    "visible": true
+  },
   "channels": [
     {
       "id": "redunolpz",
