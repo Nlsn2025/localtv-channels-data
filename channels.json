@@ -1,4 +1,10 @@
 {
+  "banner": {
+    "title":"Bolivians movies only",       
+    "description":"This secion is for Bolivian's movies only. Each week we are going to update our movies.", 
+    "icon": "https://ahayou.bo/images/20260626204856_original_light_logo444.png", 
+    "visible": true
+  },
   "tvbolstreaming": {
     "id": "tvbol-streaming",
     "name": "TVBol Streaming",
